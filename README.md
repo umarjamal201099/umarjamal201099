@@ -1,8 +1,8 @@
 # Hi, I'm Umar Jamal
 
-Software Engineer in Lahore, Pakistan, building business software with **Epicor ERP and .NET**.
+Software Engineer in Lahore, Pakistan, building business software with **.NET, SQL Server and Epicor ERP**.
 
-- **ERP Team Lead (Epicor) at Kairós Solutions** (remote, Australia): I lead Epicor ERP development (BPMs, BAQs, business logic) and REST integrations for manufacturing, distribution and food-service clients in Australia and Singapore
+- **Senior ERP Developer (Epicor) at Kairós Solutions** (remote, Australia): Epicor ERP development (BPMs, BAQs, business logic) and REST integrations for manufacturing, distribution and food-service clients in Australia and Singapore
 - **Previously:** .NET 9 backend services and single sign-on at Bahria Town; ASP.NET Core, Razor Pages and React at Dukanlay Solutions
 - **Open to** remote .NET / ERP roles and relocation to New Zealand, Australia or the Gulf
 
